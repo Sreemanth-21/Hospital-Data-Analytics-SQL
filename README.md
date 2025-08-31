@@ -1,11 +1,11 @@
-🏥 Healthcare Patient Analytics: SQL Project for Medical Data Analysis
+# 🏥 Healthcare Patient Analytics: SQL Project for Medical Data Analysis
 
 Healthcare Patient Analytics is a SQL-based project designed to clean, analyze, and transform healthcare data.
 Using the Patient Records dataset from [Kaggle](https://www.kaggle.com/datasets/kanakbaghel/hospital-management-dataset) (appointments, doctors, patients, treatments, billing), this project provides a hands-on opportunity to explore SQL techniques while working with rich healthcare information.
 
 It covers aspects like patient demographics, billing, medical diagnoses, and doctor performance, enabling meaningful insights into healthcare operations.
 
-📊 Dataset Overview
+## 📊 Dataset Overview
 
 The dataset contains the following attributes across multiple tables:
 
@@ -19,11 +19,11 @@ The dataset contains the following attributes across multiple tables:
 
 - Billing: Billing ID, appointment ID, payment mode, insurance details, amount, and payment status.
 
-🧩 Use Cases
+## 🧩 Use Cases
 
 This project demonstrates various SQL concepts and techniques, including:
 
-- Data Cleaning:
+ - ### Data Cleaning:
 
     - Standardizing gender and names.
 
@@ -31,7 +31,7 @@ This project demonstrates various SQL concepts and techniques, including:
 
     - Ensuring valid date formats.
 
-- Data Analysis:
+- ### Data Analysis:
 
     - Average treatment costs by disease and age group.
 
@@ -41,13 +41,13 @@ This project demonstrates various SQL concepts and techniques, including:
 
     - Revenue analysis from billing and insurance providers.
 
-- Data Preprocessing:
+- ### Data Preprocessing:
 
     - Creating joins across patients, appointments, doctors, and billing tables.
 
     - Building derived metrics such as patient visit counts and treatment success ratios.
 
-- Real-World Applications:
+- ### Real-World Applications:
 
     - Healthcare cost optimization.
 
@@ -57,7 +57,7 @@ This project demonstrates various SQL concepts and techniques, including:
 
     - Chronic disease tracking.
 
-🛠 Tools Used
+## 🛠 Tools Used
 
 - Database: PostgreSQL (compatible with MySQL, SQLite).
 
@@ -65,9 +65,9 @@ This project demonstrates various SQL concepts and techniques, including:
 
 - Editor: VS Code with PostgreSQL extension.
 
-📋 Key Features of the Project
+## 📋 Key Features of the Project
 
-- Cleaning Raw Healthcare Data:
+- ### Cleaning Raw Healthcare Data:
 
     - Removing extra/unnecessary fields.
 
@@ -75,7 +75,7 @@ This project demonstrates various SQL concepts and techniques, including:
 
     - Normalizing inconsistent records.
 
-- Comprehensive Data Analysis:
+- ### Comprehensive Data Analysis:
 
     - Cost analysis of treatments across diseases and demographics.
 
@@ -83,7 +83,7 @@ This project demonstrates various SQL concepts and techniques, including:
 
     - Revenue breakdown by insurance providers.
 
-- Advanced SQL Techniques:
+- ### Advanced SQL Techniques:
 
     - Common Table Expressions (CTEs).
 
@@ -91,7 +91,7 @@ This project demonstrates various SQL concepts and techniques, including:
 
     - Aggregations and subqueries for trend analysis.
 
-- Practical Applications:
+- ### Practical Applications:
 
     - Optimizing patient care delivery.
 
